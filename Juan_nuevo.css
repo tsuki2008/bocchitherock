@@ -1,0 +1,101 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    background-image: url('BANNERWEB.png');
+    background-size: cover;
+    background-position: center;
+    padding: 60px 20px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+nav {
+    background-image: url('CANCION.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 2px solid #ccc;
+}
+
+section {
+    background-image: url('VIEJITO.jpg');
+    background-size: cover;
+    background-position: center;
+    flex: 3;
+    padding: 20px;
+}
+
+aside {
+    background-image: url('LOGO.jpg');
+    background-size: cover;
+    background-position: center;
+    flex: 1;
+    padding: 20px;
+    text-align: right;
+}
+
+footer {
+    background-image: url('BLUE\ LOCK.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.main-container {
+    display: flex;
+    flex: 1;
+    background-color: #0000ff;
+    padding: 10px;
+    gap: 10px;
+}
+
+.divider {
+    border-top: 5px solid brown;
+    margin: 10px 0;
+}
+
+.integrante-img {
+    border-radius: 10px;
+    border: 2px solid white;
+    margin-bottom: 10px;
+}
+
+#cabecera-principal {
+    text-align: center;
+    border: 4px dashed yellow;
+}
+
+#lista-canciones {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 15px 15px 15px 40px;
+    border-radius: 8px;
+}
+
+#seccion-login {
+    background-color: #ddd;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-weight: bold;
+}
